@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|c:\\users\\bit\\desktop\\music_player\\soundplayer\\soundplayer\\control\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|solutionrelative:soundplayer\\control\\manager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|c:\\users\\bit\\desktop\\music_player\\soundplayer\\soundplayer\\control\\manager_network.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|solutionrelative:soundplayer\\control\\manager_network.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\soundplayer\\control\\manager_listen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|solutionrelative:soundplayer\\control\\manager_listen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|c:\\users\\bit\\desktop\\music_player\\soundplayer\\soundplayer\\ui\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|solutionrelative:soundplayer\\ui\\playlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\soundplayer\\network\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF2591B6-4DA8-4B66-93EF-BAAB78A0F862}|SoundPlayer\\SoundPlayer.csproj|solutionrelative:soundplayer\\network\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Packet.cs",
+              "DocumentMoniker": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Network\\Packet.cs",
+              "RelativeDocumentMoniker": "SoundPlayer\\Network\\Packet.cs",
+              "ToolTip": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Network\\Packet.cs",
+              "RelativeToolTip": "SoundPlayer\\Network\\Packet.cs",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAABoAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:40:23.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Manager_listen.cs",
+              "DocumentMoniker": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager_listen.cs",
+              "RelativeDocumentMoniker": "SoundPlayer\\Control\\Manager_listen.cs",
+              "ToolTip": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager_listen.cs",
+              "RelativeToolTip": "SoundPlayer\\Control\\Manager_listen.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAK8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-05T05:40:19.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Manager_network.cs",
+              "DocumentMoniker": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager_network.cs",
+              "RelativeDocumentMoniker": "SoundPlayer\\Control\\Manager_network.cs",
+              "ToolTip": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager_network.cs",
+              "RelativeToolTip": "SoundPlayer\\Control\\Manager_network.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:24:50.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Manager.cs",
+              "DocumentMoniker": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager.cs",
+              "RelativeDocumentMoniker": "SoundPlayer\\Control\\Manager.cs",
+              "ToolTip": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\Control\\Manager.cs",
+              "RelativeToolTip": "SoundPlayer\\Control\\Manager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:22:13.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayList.cs",
+              "DocumentMoniker": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\UI\\PlayList.cs",
+              "RelativeDocumentMoniker": "SoundPlayer\\UI\\PlayList.cs",
+              "ToolTip": "C:\\Users\\bit\\Desktop\\music_player\\SoundPlayer\\SoundPlayer\\UI\\PlayList.cs",
+              "RelativeToolTip": "SoundPlayer\\UI\\PlayList.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-20T00:21:38.836Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

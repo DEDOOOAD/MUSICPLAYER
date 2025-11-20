@@ -1,0 +1,132 @@
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.AssemblyReference.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.Properties.Resources.resources
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.GenerateResource.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.CoreCompileInputs.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.SuggestedBindingRedirects.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.32.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.64.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPla.DB319F34.Up2Date
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\PlayList.accession.resources
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\PlayList.MainForm.resources
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\PlayList.PlayList.resources
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.Album.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.32.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.64.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.AssemblyReference.cache
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.SuggestedBindingRedirects.cache
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\PlayList.Album.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\PlayList.accession.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\PlayList.MainForm.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\PlayList.PlayList.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.Properties.Resources.resources
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.GenerateResource.cache
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.CoreCompileInputs.cache
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPla.DB319F34.Up2Date
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.pdb
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.32.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\libmp3lame.64.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe.config
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.exe
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\SoundPlayer.pdb
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.pdb
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\HtmlAgilityPack.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\MP3Sharp.pdb
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Asio.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Core.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Lame.pdb
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Midi.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinForms.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\NAudio.WinMM.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.AssemblyReference.cache
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.SuggestedBindingRedirects.cache
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe.config
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\PlayList.Album.resources
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\PlayList.accession.resources
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\PlayList.MainForm.resources
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\PlayList.PlayList.resources
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.Properties.Resources.resources
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.GenerateResource.cache
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.csproj.CoreCompileInputs.cache
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPla.DB319F34.Up2Date
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.exe
+C:\Users\bit\Desktop\music_player\SoundPlayer\SoundPlayer\obj\Debug\SoundPlayer.pdb
