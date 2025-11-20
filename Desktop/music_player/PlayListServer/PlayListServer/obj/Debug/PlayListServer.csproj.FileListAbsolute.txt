@@ -1,0 +1,95 @@
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe.config
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\bin\Debug\PlayListServer.pdb
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.AssemblyReference.cache
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.CoreCompileInputs.cache
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\obj\Debug\PlayListServer.pdb
+C:\Users\bit\Desktop\C# 수업\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\PlayListServer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.AssemblyReference.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.CoreCompileInputs.cache
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayListServer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lhs10\OneDrive\바탕 화면\새 폴더\PlayListServer\PlayListServer\obj\Debug\PlayList.F7FE9C21.Up2Date
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe.config
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\PlayListServer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.AssemblyReference.cache
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.CoreCompileInputs.cache
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayList.F7FE9C21.Up2Date
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayListServer.pdb
+C:\Users\lhs10\OneDrive\바탕 화면\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe.config
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe.config
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\PlayListServer.exe
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\PlayListServer.pdb
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.dll
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\Microsoft.Win32.Registry.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Asio.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Core.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Midi.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.Wasapi.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.WinForms.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\NAudio.WinMM.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\System.Security.AccessControl.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\bin\Debug\System.Security.Principal.Windows.xml
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.AssemblyReference.cache
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe.config
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayListServer.csproj.CoreCompileInputs.cache
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayList.F7FE9C21.Up2Date
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayListServer.exe
+C:\Users\bit\Desktop\music_player\PlayListServer\PlayListServer\obj\Debug\PlayListServer.pdb
